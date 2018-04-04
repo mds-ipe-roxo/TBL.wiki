@@ -1,1 +1,1 @@
-Welcome to the TBL wiki!
+|alguma coisa|
