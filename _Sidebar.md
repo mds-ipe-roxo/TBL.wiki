@@ -1,2 +1,2 @@
 # Release 1
-* [Planejamento de release]()
+* [Planejamento de release](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-da-release)
