@@ -4,9 +4,9 @@
 |---|:---:|---|--- |
 |Mateus O. Patrício|MDS|o.mateus.p@gmail.com|[@omateusp](https://github.com/omateusp)
 |Bruno R. Santos|MDS|bruesmambruesman@hotmail.com|[@BRZangado](https://github.com/BRZangado)
-|Julio Cesar Litwin Lima|MDS|j.litwin@live.com|[@a](https://github.com/Matheusss03)
-|aa|MDS|aa|[@aa](https://github.com/naiieandrade)
-|aa|MDS|aa|[@aa](https://github.com/MrVictor42)
+|Julio Cesar L. Lima|MDS|j.litwin@live.com|[@a](https://github.com/Matheusss03)
+|Iago O. M. Ribeiro|MDS|aa|[@aa](https://github.com/naiieandrade)
+|aa|MDS|aa|[@nicaloribeiro](https://github.com/nicaloribeiro)
 |aa|MDS|aa|[@aa](https://github.com/MrVictor42)
 
 # Equipe de apoio
