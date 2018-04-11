@@ -13,8 +13,8 @@
 
 | Nome |  Papel  |  E-mail  |   Github  |
 |---|:---:|---|--- |
-|Ajax|Professor|aa|[@rikosdf](https://github.com/rikosdf)
-|Cristiane Ramos|Professora|aa|[@Cristianesramos](https://github.com/Cristianesramos)
+|Ricardo Ajax Dias Kosloski|Professor|aa|[@rikosdf](https://github.com/rikosdf)
+|Cristiane Soares Ramos|Professora|aa|[@Cristianesramos](https://github.com/Cristianesramos)
 |Emanoel Belchior|Monitor|aa|[@Nukdown](https://github.com/Nukdown)
 |Matheus Batista|Monitor|aa|[@Matheusbsilva](https://github.com/Matheusbsilva)
 |Victor Arnaud|Product Owner|aa|[@victorarnaud](https://github.com/victorarnaud)
