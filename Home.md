@@ -11,10 +11,10 @@
 
 # Equipe de apoio
 
-| Nome |  Disciplina  |  E-mail  |   Github  |
+| Nome |  Papel  |  E-mail  |   Github  |
 |---|:---:|---|--- |
-|Ajax|MDS|aa|[@rikosdf](https://github.com/rikosdf)
-|Cristiane Ramos|MDS|aa|[@Cristianesramos](https://github.com/Cristianesramos)
-|Emanoel Belchior|MDS|aa|[@Nukdown](https://github.com/Nukdown)
-|Matheus Batista|MDS|aa|[@Matheusbsilva](https://github.com/Matheusbsilva)
-|Victor Arnaud|MDS|aa|[@victorarnaud](https://github.com/victorarnaud)
+|Ajax|Professor|aa|[@rikosdf](https://github.com/rikosdf)
+|Cristiane Ramos|Professora|aa|[@Cristianesramos](https://github.com/Cristianesramos)
+|Emanoel Belchior|Monitor|aa|[@Nukdown](https://github.com/Nukdown)
+|Matheus Batista|Monitor|aa|[@Matheusbsilva](https://github.com/Matheusbsilva)
+|Victor Arnaud|Product Owner|aa|[@victorarnaud](https://github.com/victorarnaud)
