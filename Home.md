@@ -13,7 +13,7 @@
 
 | Nome |  Disciplina  |  E-mail  |   Github  |
 |---|:---:|---|--- |
-|Ajax|MDS|aa|[@a](https://github.com/omateusp)
+|Ajax|MDS|aa|[@rikosdf](https://github.com/rikosdf)
 |Cristiane Ramos|MDS|aa|[@Cristianesramos](https://github.com/Cristianesramos)
 |Emanoel Belchior|MDS|aa|[@Nukdown](https://github.com/Nukdown)
 |Matheus Batista|MDS|aa|[@Matheusbsilva](https://github.com/Matheusbsilva)
