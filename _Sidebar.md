@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/7e999SJ.png)
-### Release 1
-* [Planejamento de release](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-da-release)
+### Release 01
+* [Planejamento de release](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-da-release-01)
 
 ### Sprints
 * **Sprint 00**
