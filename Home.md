@@ -1,3 +1,5 @@
+![TBLC](https://imgur.com/6NqaZ7a)
+
 # Equipe de desenvolvimento
 
 | Nome |  Disciplina  |  E-mail  |   Github  |
@@ -11,10 +13,10 @@
 
 # Equipe de apoio
 
-| Nome |  Papel  |  E-mail  |   Github  |
-|---|:---:|---|--- |
-|Ricardo Ajax Dias Kosloski|Professor|aa|[@rikosdf](https://github.com/rikosdf)
-|Cristiane Soares Ramos|Professora|aa|[@Cristianesramos](https://github.com/Cristianesramos)
-|Emanoel Belchior|Monitor|aa|[@Nukdown](https://github.com/Nukdown)
-|Matheus Batista|Monitor|aa|[@Matheusbsilva](https://github.com/Matheusbsilva)
-|Victor Arnaud|Product Owner|aa|[@victorarnaud](https://github.com/victorarnaud)
+| Nome |  Papel  |   Github  |
+|---|:---:|--- |
+|Ricardo Ajax Dias Kosloski|Professor|[@rikosdf](https://github.com/rikosdf)
+|Cristiane Soares Ramos|Professora|[@Cristianesramos](https://github.com/Cristianesramos)
+|Emanoel Belchior|Monitor|[@Nukdown](https://github.com/Nukdown)
+|Matheus Batista|Monitor|[@Matheusbsilva](https://github.com/Matheusbsilva)
+|Victor Arnaud|Product Owner|[@victorarnaud](https://github.com/victorarnaud)
