@@ -1,4 +1,4 @@
-![TBLC](https://imgur.com/6NqaZ7a)
+![](https://i.imgur.com/6NqaZ7a.png)
 
 # Equipe de desenvolvimento
 
