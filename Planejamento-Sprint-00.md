@@ -24,6 +24,14 @@
 ## Backlog
 O backlog dessa sprint foi decidido pelos monitores na issue [Planejamento da sprint 00](https://github.com/mds-ipe-roxo/TBL/issues/1).
 
+| ID | Descrição | Responsáveis | Status |
+|:--:|:---------:|:------------:|:------:|
+|[#02](https://github.com/mds-ipe-roxo/TBL/issues/2)|Configurar o ambiente instalando o ZenHub e instalar o sistema operacional|Todos|**Nova**|
+|[#03](https://github.com/mds-ipe-roxo/TBL/issues/3)|Adquirir conhecimento a cerca da metodologia de desenvolvimento Scrum e Xp|Todos|**Nova**|
+|[#04](https://github.com/mds-ipe-roxo/TBL/issues/4)|Definir o horário dos rituais e colocar na wiki|Nicalo e Iago|**Nova**|
+|[#05](https://github.com/mds-ipe-roxo/TBL/issues/5)|Descrever papéis e representantes de cada papel(Documento de metodologia)|Julio e Jacó|**Nova**|
+|[#06](https://github.com/mds-ipe-roxo/TBL/issues/6)|Reunir com o cliente(Victor) e levantar os requisitos da funcionalidade planejada, e documentar na wiki|Mateus e Bruno|**Nova**|
+
 ## Presença
 | Aluno | Presente |
 |:---:|:---:|
