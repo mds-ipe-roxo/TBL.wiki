@@ -6,7 +6,7 @@ Bem vindo à wiki do grupo de MDS Ipê roxo da turma B do primeiro semestre de 2
 # Equipe de desenvolvimento
 
 | Nome |  Papel  |  E-mail  |   Github  |
-|:------:|:---:|---|--- |
+|:---:|:---:|:---:|:---:|
 |Mateus O. Patrício|Aluno|o.mateus.p@gmail.com|[@omateusp](https://github.com/omateusp)
 |Bruno R. Santos|Aluno|bruesmambruesman@hotmail.com|[@BRZangado](https://github.com/BRZangado)
 |Julio Cesar L. Lima|Aluno|j.litwin@live.com|[@jclitwin](https://github.com/jclitwin)
@@ -17,7 +17,7 @@ Bem vindo à wiki do grupo de MDS Ipê roxo da turma B do primeiro semestre de 2
 # Equipe de apoio
 
 | Nome |  Papel  |   Github  |
-|---|:---:|--- |
+|:---:|:---:|:---:|
 |Ricardo Ajax Dias Kosloski|Professor|[@rikosdf](https://github.com/rikosdf)
 |Cristiane Soares Ramos|Professora|[@Cristianesramos](https://github.com/Cristianesramos)
 |Emanoel Belchior|Monitor|[@Nukdown](https://github.com/Nukdown)
