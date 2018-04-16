@@ -6,7 +6,7 @@ Bem vindo à wiki do grupo de MDS Ipê roxo da turma B do primeiro semestre de 2
 # Equipe de desenvolvimento
 
 | Nome |  Papel  |  E-mail  |   Github  |
-|---|:---:|---|--- |
+|----|:---:|---|--- |
 |Mateus O. Patrício|Desenvolvedor|o.mateus.p@gmail.com|[@omateusp](https://github.com/omateusp)
 |Bruno R. Santos|Desenvolvedor|bruesmambruesman@hotmail.com|[@BRZangado](https://github.com/BRZangado)
 |Julio Cesar L. Lima|Desenvolvedor|j.litwin@live.com|[@jclitwin](https://github.com/jclitwin)
