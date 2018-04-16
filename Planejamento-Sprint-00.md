@@ -32,6 +32,10 @@ O backlog dessa sprint foi decidido pelos monitores na issue [Planejamento da sp
 |[#05](https://github.com/mds-ipe-roxo/TBL/issues/5)|Descrever papéis e representantes de cada papel(Documento de metodologia)|Julio e Jacó|**Nova**|
 |[#06](https://github.com/mds-ipe-roxo/TBL/issues/6)|Reunir com o cliente(Victor) e levantar os requisitos da funcionalidade planejada, e documentar na wiki|Mateus e Bruno|**Nova**|
 
+## Quadro conhecimento
+![](https://i.imgur.com/JzxRTMD.png)
+![](https://i.imgur.com/bm9k4fc.png)
+
 ## Presença
 | Aluno | Presente |
 |:---:|:---:|
