@@ -24,11 +24,11 @@
 
 ## Backlog
 
-| ID | Descrição | Responsáveis | Status |
-|:--:|:---------:|:------------:|:------:|
-|[#07](https://github.com/mds-ipe-roxo/TBL/issues/7)|Criação do layout da primeira tela da feature de lista de chamada|Julio e Jacó|**Nova**|
-|[#08](https://github.com/mds-ipe-roxo/TBL/issues/8)|Criação do layout da segunda tela da feature de lista de chamada|Nicalo e Iago|**Nova**|
-|[#09](https://github.com/mds-ipe-roxo/TBL/issues/9)|Criação do layout da terceira tela da feature de lista de chamada|Mateus e Bruno|**Nova**|
+| ID | História | Pontuação | Responsáveis  | Status |
+|:--:|:--------:|:---------:|:-------------:|:------:|
+|[#07](https://github.com/mds-ipe-roxo/TBL/issues/7)|Eu como professor, quero que esteja disponível duas opções: 1 - Abrir nova lista de chamada e 2 - Ver/Editar lista de chamada antiga|1|Julio e Jacó|**Nova**|
+|[#08](https://github.com/mds-ipe-roxo/TBL/issues/8)|Eu como professor, quero que esteja disponível entrada de texo para o número e para a data da aula correspondente à chamada|2|Nicalo e Iago|**Nova**|
+|[#09](https://github.com/mds-ipe-roxo/TBL/issues/9)|Eu como professor, quero que seja apresentado uma tela com informações sobre a aula e sua data, uma simulação de lista de alunos, com checkbox's para marcação de presença.|5|Mateus e Bruno|**Nova**|
 
 ## Quadro de conhecimento
 ![](https://i.imgur.com/JzxRTMD.png)
