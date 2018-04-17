@@ -1,6 +1,7 @@
 # Planejamento da Sprint 01
 ## Período
 **Início:** 17/04/2018
+
 **Fim:** 21/04/2018
 
 ## Reunião
