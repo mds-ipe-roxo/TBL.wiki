@@ -25,6 +25,6 @@
 
 | ID | Descrição | Responsáveis | Status |
 |:--:|:---------:|:------------:|:------:|
-|[#09](https://github.com/mds-ipe-roxo/TBL/issues/9)|Criação do layout da primeira tela da feature de lista de chamada|Todos|**Nova**|
-|[#08](https://github.com/mds-ipe-roxo/TBL/issues/8)|Criação do layout da segunda tela da feature de lista de chamada|Todos|**Nova**|
-|[#07](https://github.com/mds-ipe-roxo/TBL/issues/7)|Criação do layout da terceira tela da feature de lista de chamada|Todos|**Nova**|
+|[#09](https://github.com/mds-ipe-roxo/TBL/issues/9)|Criação do layout da terceira tela da feature de lista de chamada|Mateus e Bruno|**Nova**|
+|[#08](https://github.com/mds-ipe-roxo/TBL/issues/8)|Criação do layout da segunda tela da feature de lista de chamada|Nicalo e Iago|**Nova**|
+|[#07](https://github.com/mds-ipe-roxo/TBL/issues/7)|Criação do layout da primeira tela da feature de lista de chamada|Julio e Jacó|**Nova**|
