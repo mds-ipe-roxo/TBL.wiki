@@ -8,3 +8,4 @@
   * [Resultado](https://github.com/mds-ipe-roxo/TBL/wiki/Resultado-Sprint-00)
 * **Sprint 01**
   * [Planejamento](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-Sprint-01)
+  * [Resultado](https://github.com/mds-ipe-roxo/TBL/wiki/Resultado-Sprint-01)
