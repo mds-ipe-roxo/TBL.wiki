@@ -7,7 +7,7 @@ Segunda à sexta 12:00.
 
 #Burndown Chart
 
-![](https://imgur.com/5JDUjq3)
+[](https://i.imgur.com/5JDUjq3.png)
 
 #Principais dificuldades
 * Falta de conhecimento das tecnologias necessárias.
