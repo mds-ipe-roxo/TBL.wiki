@@ -1,4 +1,4 @@
-# Planejamento da Sprint 01
+# Planejamento da Sprint 02
 ## Período
 **Início:** 30/04/2018
 
