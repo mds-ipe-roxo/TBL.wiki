@@ -11,3 +11,11 @@
 
 * Nova branch: https://github.com/mds-ipe-roxo/TBL/tree/chamada
 * Protótipo atualizado com a simulação da nova funcionalidade de lista de chamada: https://github.com/mds-ipe-roxo/TBL/tree/chamada/TBL-Prototype/classes
+
+## Burndowchart
+
+![](https://imgur.com/cpjglcc)
+
+## Principais dificuldades
+* Falta de conhecimento da maioria da equipe acerca das tecnologias utilizadas
+* Falta de tempo para reuniões e desenvolvimento em pares
