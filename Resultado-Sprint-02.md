@@ -12,7 +12,7 @@
 * Nova branch: https://github.com/mds-ipe-roxo/TBL/tree/chamada
 * Protótipo atualizado com a simulação da nova funcionalidade de lista de chamada: https://github.com/mds-ipe-roxo/TBL/tree/chamada/TBL-Prototype/classes
 
-## Burndowchart
+## Burndow chart
 
 ![](https://i.imgur.com/cpjglcc.png)
 
