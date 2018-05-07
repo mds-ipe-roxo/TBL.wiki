@@ -14,7 +14,7 @@
 
 ## Burndowchart
 
-![](https://imgur.com/cpjglcc)
+[Imgur](https://i.imgur.com/cpjglcc.png)
 
 ## Principais dificuldades
 * Falta de conhecimento da maioria da equipe acerca das tecnologias utilizadas
