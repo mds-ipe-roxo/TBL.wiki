@@ -9,5 +9,5 @@ Segunda à sexta 12:00.
 
 ![](https://i.imgur.com/5JDUjq3.png)
 
-#Principais dificuldades
+## Principais dificuldades
 * Falta de conhecimento das tecnologias necessárias.
