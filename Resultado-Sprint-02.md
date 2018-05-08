@@ -22,7 +22,8 @@
 
   * ![](https://i.imgur.com/aAShexI.png)
   * Novo botão:
-    *![](https://i.imgur.com/xtgf9JW.png)
+
+  ![](https://i.imgur.com/xtgf9JW.png)
   * https://github.com/mds-ipe-roxo/TBL/blob/chamada/TBL-Prototype/classes/class.html
 
 ## Burndow chart
