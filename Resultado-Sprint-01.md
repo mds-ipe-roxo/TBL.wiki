@@ -10,8 +10,8 @@ Segunda à sexta 12:00.
 |[#09](https://github.com/mds-ipe-roxo/TBL/issues/9)|Eu como professor, quero que seja apresentado uma tela com informações sobre a aula e sua data, uma simulação de lista de alunos, com checkbox's para marcação de presença.|5|Mateus e Bruno|**DONE**|
 
 ## Resultados
-* [Issue #07](https://github.com/mds-ipe-roxo/TBL/issues/7)
-  * Link
+* **[Issue #07]**(https://github.com/mds-ipe-roxo/TBL/issues/7)
+  * ![](https://i.imgur.com/ZrGDrPi.png)
 
 ## Burndown Chart
 
