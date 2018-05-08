@@ -12,6 +12,7 @@ Segunda à sexta 12:00.
 ## Resultados
 * **[Issue #07](https://github.com/mds-ipe-roxo/TBL/issues/7)**
   * ![](https://i.imgur.com/ZrGDrPi.png)
+  * https://github.com/mds-ipe-roxo/TBL/blob/chamada/TBL-Prototype/classes/attendence_new.html
 
 ## Burndown Chart
 
