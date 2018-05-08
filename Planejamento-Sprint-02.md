@@ -28,3 +28,4 @@
 |:--:|:--------:|:---------:|:-------------:|:------:|
 |[#10](https://github.com/mds-ipe-roxo/TBL/issues/10)|Eu como usuário, quero uma pré visualização dentro do protótipo do software, de como ficará a funcionalidade lista de chamada|5|Julio e Bruno|**Done**|
 |[#11](https://github.com/mds-ipe-roxo/TBL/issues/11)|Criar nova branch, "chamada", a partir da dev|2|Bruno e Matheus|**Done**|
+|[#12](https://github.com/mds-ipe-roxo/TBL/issues/12)|Eu como professor, quero acesso à lista de chamada através de um botão no menu lateral.|5|Bruno e Matheus|**Done**|
