@@ -11,7 +11,7 @@ Segunda à sexta 12:00.
 
 ## Resultados
 * [Issue #07](https://github.com/mds-ipe-roxo/TBL/issues/7)
-** Link
+  * Link
 
 ## Burndown Chart
 
