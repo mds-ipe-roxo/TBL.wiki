@@ -1,6 +1,5 @@
 # Diagrama de classe com a adição da nova feature
 ***
-***
 ## Diagrama de classe
 ***
 
