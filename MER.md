@@ -65,6 +65,14 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |created_at|date|automático|Data de criação da disciplina|
 |updated_at|date|automático|Data de modificação da disciplina|
 
+#### <a name="attendence">Attendence</a>:
+
+|Atributo|Tipo|Característica|Descrição|
+|--------|----|--------------|---------|
+|discipline|[Discipline](#discipline)|obrigatório|Disciplina na qual a chamada pertence|
+|date|Date|obrigatório|Data da aula|
+|students|List<User>|opcional|Lista de estudantes que compareceram à aula|
+
 #### <a name="group">Group</a>:
 
 |Atributo|Tipo|Característica|Descrição|
