@@ -1,4 +1,8 @@
 ![](https://i.imgur.com/7e999SJ.png)
+
+### Arquitetura
+* [MER](https://github.com/mds-ipe-roxo/TBL/wiki/MER)
+
 ### Release 01
 * [Planejamento de release](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-da-release-01)
 
