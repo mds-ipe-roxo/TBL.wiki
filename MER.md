@@ -71,7 +71,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |--------|----|--------------|---------|
 |discipline|[Discipline](#discipline)|obrigatório|Disciplina na qual a chamada pertence|
 |date|Date|obrigatório|Data da aula|
-|students|List<User>|opcional|Lista de estudantes que compareceram à aula|
+|students|List<[User](#user)>|opcional|Lista de estudantes que compareceram à aula|
 
 #### <a name="group">Group</a>:
 
