@@ -226,6 +226,16 @@ DISCIPLINE tem USER (Monitor):
 - Uma disciplina pode ter vários monitores, e um monitor pode estar em várias disciplinas.
 - **Cardinalidade**: NxM
 
+ATTENDENCE tem USER (Estudante):
+
+- Uma chamada pode ter vários estudantes, e um estudante pode estar em várias chamadas.
+- **Cardinalidade**: NxM
+
+ATTENDENCE pertence DISCIPLINE:
+
+- Uma chamada pertencer a uma disciplina, porém uma disciplina poder ter várias chamadas.
+- **Cardinalidade**: Nx1
+
 GROUP tem USER (Estudante):
 
 - Um grupo pode ter vários estudantes, e um estudante pode estar em vários grupos.
