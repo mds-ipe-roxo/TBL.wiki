@@ -2,7 +2,7 @@
 
 ### Arquitetura
 * [MER](https://github.com/mds-ipe-roxo/TBL/wiki/MER)
-* [Diagram de classes](https://github.com/mds-ipe-roxo/TBL/wiki/Diagrama-de-Classe)
+* [Diagrama de classes](https://github.com/mds-ipe-roxo/TBL/wiki/Diagrama-de-Classe)
 
 ### Release 01
 * [Planejamento de release](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-da-release-01)
