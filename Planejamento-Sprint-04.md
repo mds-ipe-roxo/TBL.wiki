@@ -31,7 +31,6 @@
 |[#18](https://github.com/mds-ipe-roxo/TBL/issues/18)|Com o objetivo de melhorar a experiência do usuário, a página de inserção da data e a página de listagem e checagem serão unificadas em uma página só.|2|Iago e Bruno|**New**|
 |[#19](https://github.com/mds-ipe-roxo/TBL/issues/19)|Com a exclusão da página de inserção de data, esse campo será redirecionado para a página de listagem e checagem de alunos.|2|Nícalo e Mateus|**New**|
 |[#20](https://github.com/mds-ipe-roxo/TBL/issues/20)|Nos dados de cadastro de usuário do Software não possui o campo "Matrícula", portanto deverá ser trocado pelo campo "Nome"|2|Bruno e Júlio|**New**|
-|[#16](https://github.com/mds-ipe-roxo/TBL/issues/16)|Desenhar em forma de diagrama a classe (ou entidade/modelo) lista de chamada|2|Bruno|**New**|
 
 ### User storys
 | ID | História de usuário | Pontuação | Responsáveis  | Status |
