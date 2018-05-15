@@ -26,6 +26,8 @@
 
 ## Resultados
 
+### Tarefas Concluídas
+
 * **[Issue #13](https://github.com/mds-ipe-roxo/TBL/issues/13)**
 
   * https://github.com/mds-ipe-roxo/TBL/wiki/Diagrama-de-Classe
@@ -34,10 +36,12 @@
 
   * https://github.com/mds-ipe-roxo/TBL/wiki/MER
 
-* **[Issue #15](https://github.com/mds-ipe-roxo/TBL/issues/15)**
-
-  * https://github.com/mds-ipe-roxo/TBL/wiki/Backlog-do-produto
-
 * **[Issue #16](https://github.com/mds-ipe-roxo/TBL/issues/16)**
 
   * ![](https://i.imgur.com/7m6kTVN.jpg)
+
+### Tarefas Não Concluídas
+
+* **[Issue #15](https://github.com/mds-ipe-roxo/TBL/issues/15)**
+
+  * https://github.com/mds-ipe-roxo/TBL/wiki/Backlog-do-produto
