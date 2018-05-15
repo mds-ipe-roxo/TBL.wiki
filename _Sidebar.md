@@ -20,5 +20,7 @@
 * **Sprint 03**
   * [Planejamento](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-Sprint-03)
   * [Resultado](https://github.com/mds-ipe-roxo/TBL/wiki/Resultado-Sprint-03)
+* **Sprint 04**
+  * [Planejamento](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-Sprint-04)
 
 
