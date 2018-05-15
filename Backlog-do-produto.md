@@ -5,3 +5,6 @@
 |[#09](https://github.com/mds-ipe-roxo/TBL/issues/9)|Eu como professor, quero que seja apresentado uma tela com informações sobre a aula e sua data, uma simulação de lista de alunos, com checkbox's para marcação de presença.|5|Mateus e Bruno|**Done**|
 |[#10](https://github.com/mds-ipe-roxo/TBL/issues/10)|Eu como usuário, quero uma pré visualização dentro do protótipo do software, de como ficará a funcionalidade lista de chamada|5|Julio e Bruno|**Done**|
 |[#12](https://github.com/mds-ipe-roxo/TBL/issues/12)|Eu como professor, quero acesso à lista de chamada através de um botão no menu lateral.|5|Bruno e Matheus|**Done**|
+|[#21](https://github.com/mds-ipe-roxo/TBL/issues/21)|Eu como professor, quero acesso à lista de chamada através de um botão na sidebar.|5|Mateus e Bruno|**New**|
+|[#22](https://github.com/mds-ipe-roxo/TBL/issues/22)|Eu como professor, quero que esteja disponível duas opções: Criar/Editar chamada e Ver chamadas.|5|Bruno e Jacó|**New**|
+|[#23](https://github.com/mds-ipe-roxo/TBL/issues/23)|Eu como professor, desejo ver a listagem de alunos da disciplina e poder marcar a presença de determinado aluno em determinada data.|8|Bruno e Júlio|**New**|
