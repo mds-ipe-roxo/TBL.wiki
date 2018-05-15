@@ -21,7 +21,7 @@
 |:--:|:--------:|:---------:|:-------------:|:------:|
 |[#13](https://github.com/mds-ipe-roxo/TBL/issues/13)|Eu como dono do produto, quero visualizar no diagrama de classes, a posição da nova featurem lista de chamadas, em relação às classes já existentes|5|Mateus e Bruno|**Done**|
 |[#14](https://github.com/mds-ipe-roxo/TBL/issues/14)|Eu como dono do produto, quero visualizar a relação da nova funcionalidade, lista de chamada, com as entidades já existentes|3|Júlio e Jacó|**Done**|
-|[#15](https://github.com/mds-ipe-roxo/TBL/issues/15)|Eu como dono do produto, quero visualizar no backlog do produto a nova funcionalidade lista de chamada|2|Iago e Mateus|**Done**|
+|[#15](https://github.com/mds-ipe-roxo/TBL/issues/15)|Eu como dono do produto, quero visualizar no backlog do produto a nova funcionalidade lista de chamada|2|Iago e Mateus|**Not Done**|
 |[#16](https://github.com/mds-ipe-roxo/TBL/issues/16)|Desenhar em forma de diagrama a classe lista de chamada|2|Bruno|**Done**|
 
 ## Resultados
