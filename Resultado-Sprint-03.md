@@ -1,4 +1,4 @@
-# Planejamento da Sprint 03
+# Resultado da Sprint 03
 ## Período
 **Início:** 07/05/2018
 
