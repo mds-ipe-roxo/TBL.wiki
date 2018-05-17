@@ -38,3 +38,5 @@
 |[#21](https://github.com/mds-ipe-roxo/TBL/issues/21)|Eu como professor, quero acesso à lista de chamada através de um botão na sidebar.|5|Mateus e Bruno|**New**|
 |[#22](https://github.com/mds-ipe-roxo/TBL/issues/22)|Eu como professor, quero que esteja disponível duas opções: Criar/Editar chamada e Ver chamadas.|5|Bruno e Jacó|**New**|
 |[#23](https://github.com/mds-ipe-roxo/TBL/issues/23)|Eu como professor, desejo ver a listagem de alunos da disciplina e poder marcar a presença de determinado aluno em determinada data.|8|Bruno e Júlio|**New**|
+|[#24](https://github.com/mds-ipe-roxo/TBL/issues/24)|Eu como professor, quero ver a taxa de presença de cada aluno da disciplina|8|Bruno e Júlio|**New**|
+|[#25](https://github.com/mds-ipe-roxo/TBL/issues/25)|Eu como aluno, quero ter acesso à minha taxa de presença.|8|Bruno e Nícalo|**New**|
