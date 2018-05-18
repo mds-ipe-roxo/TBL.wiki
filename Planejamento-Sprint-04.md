@@ -32,8 +32,7 @@
 |[#19](https://github.com/mds-ipe-roxo/TBL/issues/19)|Com a exclusão da página de inserção de data, esse campo será redirecionado para a página de listagem e checagem de alunos.|2|Nícalo e Mateus|**New**|
 |[#20](https://github.com/mds-ipe-roxo/TBL/issues/20)|Nos dados de cadastro de usuário do Software não possui o campo "Matrícula", portanto deverá ser trocado pelo campo "Nome"|2|Bruno e Júlio|**New**|
 |[#26](https://github.com/mds-ipe-roxo/TBL/issues/26)|Uma nova classe precisa ser adicionada no diagrama de classes|2|Mateus e Iago|**New**|
-|[#27](https://github.com/mds-ipe-roxo/TBL/issues/27)|A classe Attandance precisou sofrer uma mudança em seus atributos para que a feature funcione corretamente. Portanto, atualizar no diagrama de classe
-|2|Mateus e Nícalo|**New**|
+|[#27](https://github.com/mds-ipe-roxo/TBL/issues/27)|A classe Attandance precisou sofrer uma mudança em seus atributos para que a feature funcione corretamente. Portanto, atualizar no diagrama de classe|2|Mateus e Nícalo|**New**|
 
 ### User storys
 | ID | História de usuário | Pontuação | Responsáveis  | Status |
