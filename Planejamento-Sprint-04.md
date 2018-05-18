@@ -43,3 +43,4 @@
 |[#24](https://github.com/mds-ipe-roxo/TBL/issues/24)|Eu como professor, quero ver a taxa de presença de cada aluno da disciplina|8|Bruno e Júlio|**New**|
 |[#25](https://github.com/mds-ipe-roxo/TBL/issues/25)|Eu como aluno, quero ter acesso à minha taxa de presença.|8|Bruno e Nícalo|**New**|
 |[#28](https://github.com/mds-ipe-roxo/TBL/issues/28)|Eu como professor, caso tenha um número grande de alunos na turma, quero poder selecionar todos de uma vez na lista de chamada.|2|Bruno|**New**|
+|[#29](https://github.com/mds-ipe-roxo/TBL/issues/29)|Eu como professor, quero baixar em formato csv as taxas de presença de todos os alunos da disciplina.|2|Bruno e Iago|**New**|
