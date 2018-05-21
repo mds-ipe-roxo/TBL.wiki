@@ -23,7 +23,14 @@
 
 ## Resultados
 
+### Logado como Professor
+
 ![](https://i.imgur.com/SKG5wj2.png)
 ![](https://i.imgur.com/D3SBwz5.png)
 ![](https://i.imgur.com/AT1tSqE.png)
 ![](https://i.imgur.com/UEU9JWE.png)
+
+## Logado como aluno
+
+![](https://i.imgur.com/tGUWCMv.png)
+![](https://i.imgur.com/19nDNzV.png)
