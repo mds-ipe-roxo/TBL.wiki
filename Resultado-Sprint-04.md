@@ -18,10 +18,12 @@
 |[#23](https://github.com/mds-ipe-roxo/TBL/issues/23)|Eu como professor, desejo ver a listagem de alunos da disciplina e poder marcar a presença de determinado aluno em determinada data.|8|Bruno e Júlio|**Done**|
 |[#24](https://github.com/mds-ipe-roxo/TBL/issues/24)|Eu como professor, quero ver a taxa de presença de cada aluno da disciplina|8|Bruno e Júlio|**Done**|
 |[#25](https://github.com/mds-ipe-roxo/TBL/issues/25)|Eu como aluno, quero ter acesso à minha taxa de presença.|8|Bruno e Nícalo|**Done**|
-|[#28](https://github.com/mds-ipe-roxo/TBL/issues/28)|Eu como professor, caso tenha um número grande de alunos na turma, quero poder selecionar todos de uma vez na lista de chamada.|2|Bruno|**New**|
+|[#28](https://github.com/mds-ipe-roxo/TBL/issues/28)|Eu como professor, caso tenha um número grande de alunos na turma, quero poder selecionar todos de uma vez na lista de chamada.|2|Bruno|**Done**|
 |[#29](https://github.com/mds-ipe-roxo/TBL/issues/29)|Eu como professor, quero baixar em formato csv as taxas de presença de todos os alunos da disciplina.|2|Bruno e Iago|**Done**|
 
 ## Resultados
 
-* [Issue #21](https://github.com/mds-ipe-roxo/TBL/issues/21)
-    ![](https://i.imgur.com/SKG5wj2.png)
+![](https://i.imgur.com/SKG5wj2.png)
+![](https://i.imgur.com/D3SBwz5.png)
+![](https://i.imgur.com/AT1tSqE.png)
+![](https://i.imgur.com/UEU9JWE.png)
