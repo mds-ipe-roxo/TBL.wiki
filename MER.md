@@ -73,6 +73,16 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |date|Date|obrigatório|Data da aula|
 |students|List<[User](#user)>|opcional|Lista de estudantes que compareceram à aula|
 
+#### <a name="attendence">AttendenceRate</a>:
+
+|Atributo|Tipo|Característica|Descrição|
+|--------|----|--------------|---------|
+|discipline|[Discipline](#discipline)|obrigatório|Disciplina na qual a chamada pertence|
+|student|[User](#user)|obrigatório|Estudante da disciplina|
+|attendance_rate|float|obrigatório|Taxa de comparecimento em porcentagem|
+|times_attended|int|obrigatório|Quantidade de comparecimentos|
+|times_missed|int|obrigatório|Quantidade de faltas|
+
 #### <a name="group">Group</a>:
 
 |Atributo|Tipo|Característica|Descrição|
