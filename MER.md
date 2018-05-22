@@ -73,7 +73,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |date|Date|obrigatório|Data da aula|
 |students|List<[User](#user)>|opcional|Lista de estudantes que compareceram à aula|
 
-#### <a name="attendence">AttendenceRate</a>:
+#### <a name="attendenceRate">AttendenceRate</a>:
 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
@@ -244,6 +244,16 @@ ATTENDENCE tem USER (Estudante):
 ATTENDENCE pertence DISCIPLINE:
 
 - Uma chamada pertencer a uma disciplina, porém uma disciplina poder ter várias chamadas.
+- **Cardinalidade**: Nx1
+
+ATTENDENCERATE pertence USER (Estudante):
+
+- Uma taxa de comparecimento pertence a um estudante, e um estudante pode ter várias taxas de comparecimento.
+- **Cardinalidade**: Nx1
+
+ATTENDENCERATE pertence DISCIPLINE:
+
+- Uma taxa de comparecimento pertence a uma disciplina, porém uma disciplina poder ter várias taxa de comparecimento.
 - **Cardinalidade**: Nx1
 
 GROUP tem USER (Estudante):
