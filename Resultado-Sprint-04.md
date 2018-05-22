@@ -7,8 +7,8 @@
 |[#18](https://github.com/mds-ipe-roxo/TBL/issues/18)|Com o objetivo de melhorar a experiência do usuário, a página de inserção da data e a página de listagem e checagem serão unificadas em uma página só.|2|Iago e Bruno|**Done**|
 |[#19](https://github.com/mds-ipe-roxo/TBL/issues/19)|Com a exclusão da página de inserção de data, esse campo será redirecionado para a página de listagem e checagem de alunos.|2|Nícalo e Mateus|**Done**|
 |[#20](https://github.com/mds-ipe-roxo/TBL/issues/20)|Nos dados de cadastro de usuário do Software não possui o campo "Matrícula", portanto deverá ser trocado pelo campo "Nome"|2|Bruno e Júlio|**Done**|
-|[#26](https://github.com/mds-ipe-roxo/TBL/issues/26)|Uma nova classe precisa ser adicionada no diagrama de classes|2|Mateus e Iago|**New**|
-|[#27](https://github.com/mds-ipe-roxo/TBL/issues/27)|A classe Attandance precisou sofrer uma mudança em seus atributos para que a feature funcione corretamente. Portanto, atualizar no diagrama de classe|2|Mateus e Nícalo|**New**|
+|[#26](https://github.com/mds-ipe-roxo/TBL/issues/26)|Uma nova classe precisa ser adicionada no diagrama de classes|2|Mateus e Iago|**Done**|
+|[#27](https://github.com/mds-ipe-roxo/TBL/issues/27)|A classe Attandance precisou sofrer uma mudança em seus atributos para que a feature funcione corretamente. Portanto, atualizar no diagrama de classe|2|Mateus e Nícalo|**Done**|
 
 ### User storys
 | ID | História de usuário | Pontuação | Responsáveis  | Status |
@@ -30,7 +30,12 @@
 ![](https://i.imgur.com/AT1tSqE.png)
 ![](https://i.imgur.com/UEU9JWE.png)
 
-## Logado como aluno
+### Logado como aluno
 
 ![](https://i.imgur.com/tGUWCMv.png)
 ![](https://i.imgur.com/19nDNzV.png)
+
+### Diagrama de classes
+
+![](https://i.imgur.com/CSo153s.png)
+![](https://i.imgur.com/sabx6rb.png)
