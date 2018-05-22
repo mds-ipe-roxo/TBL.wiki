@@ -39,3 +39,7 @@
 
 ![](https://i.imgur.com/CSo153s.png)
 ![](https://i.imgur.com/sabx6rb.png)
+
+### Burndown Chart
+
+![](https://i.imgur.com/0WSxUd6.png)
