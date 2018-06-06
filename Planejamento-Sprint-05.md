@@ -1,4 +1,4 @@
-# Planejamento da Sprint 04
+# Planejamento da Sprint 05
 ## Período
 **Início:** 06/06/2018
 
