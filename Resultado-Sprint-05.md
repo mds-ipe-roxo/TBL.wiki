@@ -28,11 +28,16 @@
 
 ## Resultados
 
+### Burndown chart
+
+![](https://i.imgur.com/utGxrfU.png)
+
+
 * [#33](https://github.com/mds-ipe-roxo/TBL/issues/33)
    * https://github.com/mds-ipe-roxo/TBL/commit/87716d17969e995e6810ed6b35ad8542aaab14f7
 * [#32](https://github.com/mds-ipe-roxo/TBL/issues/32)
    * https://github.com/mds-ipe-roxo/TBL/commit/acb1d4577e65aad9e1948d3c3fbe49682d6e80e2
 * [#31](https://github.com/mds-ipe-roxo/TBL/issues/31)
-   * ![](https://i.imgur.com/TdXFlK5.png)
+   * ![](https://i.imgur.com/640rzOZ.png)
 * [#30](https://github.com/mds-ipe-roxo/TBL/issues/30)
    * Não pode ser completada devido à falta de conhecimento da equipe acerca da área de testes
