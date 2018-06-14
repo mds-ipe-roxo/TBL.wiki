@@ -27,6 +27,15 @@
   * [Planejamento](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-Sprint-05)
   * [Resultado](https://github.com/mds-ipe-roxo/TBL/wiki/Resultado-Sprint-05)
 
+### Release 02
+* [Planejamento de release](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-da-release-01)
+
+### Sprints
+
+* **Sprint 06**
+  * [Planejamento](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-Sprint-00)
+  * [Resultado](https://github.com/mds-ipe-roxo/TBL/wiki/Resultado-Sprint-00)
+
 
 
 
