@@ -27,4 +27,4 @@
 
 ## Burndown chart
 
-![](https://i.imgur.com/SKG5wj2.png)
+![](https://i.imgur.com/9TCZdtL.png)
