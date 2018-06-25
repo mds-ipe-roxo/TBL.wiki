@@ -1,8 +1,7 @@
-# Validações IRAT
-# Validações e complementos da lista de exercícios.
-# Implementação de testes
-
-## Product Owner: Victor Arnaud
+## Features: 
+* Validações IRAT
+* Validações e complementos da lista de exercícios.
+* Implementação de testes
 
 ## Sobre as novas features:
 
