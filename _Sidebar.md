@@ -23,14 +23,15 @@
 * **Sprint 04**
   * [Planejamento](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-Sprint-04)
   * [Resultado](https://github.com/mds-ipe-roxo/TBL/wiki/Resultado-Sprint-04)
-* **Sprint 05**
-  * [Planejamento](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-Sprint-05)
-  * [Resultado](https://github.com/mds-ipe-roxo/TBL/wiki/Resultado-Sprint-05)
 
 ### Release 02
 * [Planejamento de release](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-Release-02)
 
 ### Sprints
+
+* **Sprint 05**
+  * [Planejamento](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-Sprint-05)
+  * [Resultado](https://github.com/mds-ipe-roxo/TBL/wiki/Resultado-Sprint-05)
 
 * **Sprint 06**
   * [Planejamento](https://github.com/mds-ipe-roxo/TBL/wiki/Planejamento-da-Sprint-06)
