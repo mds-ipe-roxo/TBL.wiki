@@ -25,8 +25,6 @@
 
 ## Backlog
 
-### Tarefas
-
 | ID | Descrição | Pontuação | Responsáveis  | Status |
 |:--:|:--------:|:---------:|:-------------:|:------:|
 |[#36](https://github.com/mds-ipe-roxo/TBL/issues/36)|Mostrar as respostas do usuário após ele submeter uma questão na lista de exercícios|3|Nícalo, Bruno e Mateus|**New**|
