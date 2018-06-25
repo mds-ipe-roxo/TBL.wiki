@@ -4,7 +4,7 @@
 
 | ID | Descrição | Pontuação | Responsáveis  | Status |
 |:--:|:--------:|:---------:|:-------------:|:------:|
-|[#30](https://github.com/mds-ipe-roxo/TBL/issues/30)|O product owner solicitou a implementação de testes em cima da nova funcionalidade|**DONE**|
+|[#30](https://github.com/mds-ipe-roxo/TBL/issues/30)|O product owner solicitou a implementação de testes em cima da nova funcionalidade|8|Bruno, Júlio, Iago e Mateus|**DONE**|
 
 ## Resultados:
 
